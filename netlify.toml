@@ -1,0 +1,6 @@
+[build]
+  command = "npm i && npm run build"
+  publish = "dist/remote-v19-app"
+  [build.environment]
+    NODE_VERSION = "20.17.0"
+    NPM_FLAGS = "--no-audit --no-fund"
