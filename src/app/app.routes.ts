@@ -4,7 +4,7 @@ export const routes: Routes = [
   {
     path: 'grid19',
     loadComponent: () =>
-      import('./grid.component').then((m) => m.GridComponent),
+      import('./feature/grid.component').then((m) => m.GridComponent),
   },
   {
     path: '**',
