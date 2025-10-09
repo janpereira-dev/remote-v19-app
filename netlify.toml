@@ -1,19 +1,21 @@
 [build]
   command = "npm i && npm run build"
-  publish = "dist/remote-v19-app"
-  [build.environment]
-    NODE_VERSION = "20.17.0"
-    NPM_FLAGS = "--no-audit --no-fund"
+  publish = "dist/remote-v17-app"
+
+[build.environment]
+  NODE_VERSION = "20.17.0"
+  NPM_FLAGS = "--no-audit --no-fund"
+  NPM_CONFIG_USERCONFIG = "/opt/build/repo/.npmrc"
 
 [[headers]]
 for = "/remoteEntry.js"
-[headers.values]
-Access-Control-Allow-Origin = "*"
-Access-Control-Allow-Methods = "GET, OPTIONS"
-Access-Control-Allow-Headers = "Origin, X-Requested-With, Content-Type, Accept"
-Cross-Origin-Resource-Policy = "cross-origin"
+  [headers.values]
+  Access-Control-Allow-Origin = "*"
+  Access-Control-Allow-Methods = "GET, OPTIONS"
+  Access-Control-Allow-Headers = "Origin, X-Requested-With, Content-Type, Accept"
+  Cross-Origin-Resource-Policy = "cross-origin"
 
 [[headers]]
 for = "/*.js"
-[headers.values]
-Access-Control-Allow-Origin = "*"
+  [headers.values]
+  Access-Control-Allow-Origin = "*"
